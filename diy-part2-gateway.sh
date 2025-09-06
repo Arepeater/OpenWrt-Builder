@@ -58,7 +58,7 @@ function clean_packages(){
 sed -i 's/root:::0:99999:7:::/root:$1$V4UetPzk$CYXluq4wUazHjmCDBCqXF.::0:99999:7:::/g' package/base-files/files/etc/shadow
 
 # Modify default IP
-sed -i 's/192.168.1.1/192.168.1.5/g' package/base-files/files/bin/config_generate
+sed -i 's/192.168.1.1/192.168.1.11/g' package/base-files/files/bin/config_generate
 
 # Modify default theme
 sed -i 's/luci-theme-bootstrap/luci-theme-argon/g' feeds/luci/collections/luci/Makefile
@@ -148,10 +148,10 @@ config_package_add default-settings-chn
 # bbr
 config_package_add kmod-tcp-bbr
 # coremark cpu 跑分
-config_package_add coremark
+#config_package_add coremark
 # autocore + lm-sensors-detect： cpu 频率、温度
-config_package_add autocore
-config_package_add lm-sensors-detect
+#config_package_add autocore
+#config_package_add lm-sensors-detect
 # nano 替代 vim
 config_package_add nano
 # upnp
@@ -183,8 +183,8 @@ config_package_del luci-app-passwall_INCLUDE_Shadowsocks_Rust_Server
 config_package_del luci-app-passwall_INCLUDE_ShadowsocksR_Libev_Client
 config_package_del luci-app-passwall_INCLUDE_ShadowsocksR_Libev_Server
 ## luci-app-easytier
-config_package_add luci-app-easytier
-config_package_add easytier
+#config_package_add luci-app-easytier
+#config_package_add easytier
 
 # 镜像生成
 # 修改分区大小
